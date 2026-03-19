@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Swiggy Clone — Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="navbar" aria-label="Primary">
+      <a class="logo" href="#" aria-label="Swiggy">
+        <span class="logo-mark" aria-hidden="true"></span>
+        <span>Swiggy</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary links">
+        <a class="nav-link" href="#">Swiggy Corporate</a>
+        <a class="nav-link" href="#">Partner with us</a>
+        <a class="button button--outline" href="#">Get the App</a>
+        <button class="icon-button" type="button" aria-label="Account">
+          <span class="icon-avatar" aria-hidden="true"></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-label="Hero banner">
+      <div class="hero-inner">
+        <div class="hero-copy">
+          <h1>Order food & groceries. Discover best restaurants. Swiggy it!</h1>
+          <p>From delicious meals to instant groceries — get everything delivered fast, safe and fresh.</p>
+
+          <div class="search-row" role="search">
+            <button class="location-picker" type="button" aria-label="Select location">
+              <span class="location-icon" aria-hidden="true"></span>
+              <span class="location-text">Nanda Nagar, Indore</span>
+              <span class="chevron" aria-hidden="true"></span>
+            </button>
+
+            <div class="search-input">
+              <span class="search-icon" aria-hidden="true"></span>
+              <input type="text" placeholder="Search for restaurant, item or more" aria-label="Search" />
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-graphics" aria-hidden="true">
+          <img class="hero-graphic hero-graphic--left" src="https://images.pexels.com/photos/4110704/pexels-photo-4110704.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Fresh ingredients" />
+          <img class="hero-graphic hero-graphic--right" src="https://images.pexels.com/photos/263941/pexels-photo-263941.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="Takeaway food" />
+        </div>
+      </div>
+    </section>
+
+    <section class="services" aria-label="Swiggy services">
+      <div class="services-inner">
+        <article class="service-card">
+          <div class="service-card__body">
+            <p class="service-card__type">FOOD DELIVERY</p>
+            <h2 class="service-card__title">FROM RESTAURANTS</h2>
+            <span class="service-badge">UPTO 60% OFF</span>
+          </div>
+          <div class="service-card__visual">
+            <img src="https://images.pexels.com/photos/70497/pexels-photo-70497.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Food delivery" />
+            <button class="service-button" type="button" aria-label="Explore food delivery">
+              <span class="arrow">→</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card__body">
+            <p class="service-card__type">INSTAMART</p>
+            <h2 class="service-card__title">INSTANT GROCERY</h2>
+            <span class="service-badge">UPTO 60% OFF</span>
+          </div>
+          <div class="service-card__visual">
+            <img src="https://images.pexels.com/photos/6627240/pexels-photo-6627240.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Instant grocery" />
+            <button class="service-button" type="button" aria-label="Explore Instamart">
+              <span class="arrow">→</span>
+            </button>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-card__body">
+            <p class="service-card__type">DINEOUT</p>
+            <h2 class="service-card__title">EAT OUT & SAVE MORE</h2>
+            <span class="service-badge">UPTO 50% OFF</span>
+          </div>
+          <div class="service-card__visual">
+            <img src="https://images.pexels.com/photos/271897/pexels-photo-271897.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Dineout" />
+            <button class="service-button" type="button" aria-label="Explore Dineout">
+              <span class="arrow">→</span>
+            </button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="app-promo" aria-label="Get the app">
+      <div class="app-promo__inner">
+        <div class="app-promo__copy">
+          <h2>Get the Swiggy App now!</h2>
+          <p>For best offers and discounts curated specially for you.</p>
+          <div class="app-qr">
+            <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=https://www.swiggy.com" alt="Scan to download" />
+            <span class="app-qr__label">Scan to download</span>
+          </div>
+        </div>
+        <div class="app-promo__graphics" aria-hidden="true">
+          <img class="promo-graphic" src="https://images.pexels.com/photos/4056552/pexels-photo-4056552.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="App preview" />
+        </div>
+      </div>
+    </section>
+
+    <section class="city-section" aria-label="Cities with food delivery">
+      <h2 class="city-section__title">Cities with food delivery</h2>
+      <div class="city-grid">
+        <button class="city-card" type="button">Order food online in Bangalore</button>
+        <button class="city-card" type="button">Order food online in Mumbai</button>
+        <button class="city-card" type="button">Order food online in Delhi</button>
+        <button class="city-card" type="button">Order food online in Hyderabad</button>
+        <button class="city-card" type="button">Order food online in Pune</button>
+        <button class="city-card" type="button">Order food online in Kolkata</button>
+        <button class="city-card" type="button">Order food online in Ahmedabad</button>
+        <button class="city-card" type="button">Order food online in Jaipur</button>
+        <button class="city-card city-card--more" type="button">Show More</button>
+      </div>
+    </section>
+
+    <section class="city-section city-section--grocery" aria-label="Cities with grocery delivery">
+      <h2 class="city-section__title">Cities with grocery delivery</h2>
+      <div class="city-grid">
+        <button class="city-card" type="button">Order grocery delivery in Bangalore</button>
+        <button class="city-card" type="button">Order grocery delivery in Mumbai</button>
+        <button class="city-card" type="button">Order grocery delivery in Delhi</button>
+        <button class="city-card" type="button">Order grocery delivery in Hyderabad</button>
+        <button class="city-card" type="button">Order grocery delivery in Pune</button>
+        <button class="city-card" type="button">Order grocery delivery in Kolkata</button>
+        <button class="city-card" type="button">Order grocery delivery in Ahmedabad</button>
+        <button class="city-card" type="button">Order grocery delivery in Jaipur</button>
+        <button class="city-card city-card--more" type="button">Show More</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-column">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Swiggy Corporate</a></li>
+          <li><a href="#">Careers</a></li>
+          <li><a href="#">Blog</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Contact us</h4>
+        <ul>
+          <li><a href="#">Help & Support</a></li>
+          <li><a href="#">Partner With Us</a></li>
+          <li><a href="#">Ride With Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Available in</h4>
+        <ul>
+          <li><a href="#">Bangalore</a></li>
+          <li><a href="#">Gurgaon</a></li>
+          <li><a href="#">Hyderabad</a></li>
+          <li><a href="#">Mumbai</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-column">
+        <h4>Life at Swiggy</h4>
+        <ul>
+          <li><a href="#">Explore With Swiggy</a></li>
+          <li><a href="#">Swiggy News</a></li>
+          <li><a href="#">Snacks</a></li>
+          <li><a href="#">Swiggy One</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-note">
+      © 2026 Swiggy Clone. This is a demo page and not affiliated with the official Swiggy website.
+    </div>
+  </footer>
+</body>
+</html>
